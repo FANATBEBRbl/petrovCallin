@@ -28,6 +28,7 @@ def handle_responses(text:str) -> str:
     if 'алапама' in processed:
         return 'тут такое про тебя говорят, надевай вторые штаны, потому что первый слетят! @lightbringer4290'
 
+# debug
 
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     message_type: str = update.message.chat.type
