@@ -17,7 +17,16 @@ def handle_responses(text:str) -> str:
         return 'тебя обсуждаем @lightbringer4290'
     
     if 'миша' in processed:
-        return 'мишган глянь че тут @lightbringer4290'
+        return 'глянь че тут @lightbringer4290'
+
+    if 'мишган' in processed:
+        return 'тут такое пишут про тебя! я бы на твоем месте зашел посмотреть @lightbringer4290'
+
+    if 'мишань' in processed:
+        return 'опять все пропускаешь... @lightbringer4290'
+
+    if 'алапама' in processed:
+        return 'тут такое про тебя говорят, надевай вторые штаны, потому что первый слетят! @lightbringer4290'
 
 
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -41,11 +50,11 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 async def error(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    print(f'Обновите {update} потому что я заебался блять я не могу из за этой хуйни работать {context.error}')
+    print(f'Ало {update} нихуя не сработало потому, что {context.error}')
 
 # commands
 if __name__ == '__main__':
-    print('запуск пидора')
+    print('опять за работу')
     app = Application.builder().token(TOKEN).build()
 
     app.add_handler(CommandHandler('start', start_command))
@@ -57,5 +66,5 @@ if __name__ == '__main__':
     app.add_error_handler(error)
 
     # polls
-    print('проверка')
+    print('сканирую')
     app.run_polling(poll_interval=5)
