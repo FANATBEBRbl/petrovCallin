@@ -22,13 +22,13 @@ def handle_responses(text:str) -> str:
     if 'мишган' in processed:
         return 'тут такое пишут про тебя! я бы на твоем месте зашел посмотреть @lightbringer4290'
 
-    if 'мишань' in processed:
+    if 'михаил' in processed:
         return 'опять все пропускаешь... @lightbringer4290'
-
+    
     if 'алапама' in processed:
-        return 'тут такое про тебя говорят, надевай вторые штаны, потому что первый слетят! @lightbringer4290'
+        return 'тут такое про тебя говорят, надевай вторые штаны, потому что первые слетят! @lightbringer4290'
+    
 
-# debug
 
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     message_type: str = update.message.chat.type
@@ -68,4 +68,4 @@ if __name__ == '__main__':
 
     # polls
     print('сканирую')
-    app.run_polling(poll_interval=5)
+    app.run_polling(poll_interval=1)
