@@ -1,5 +1,4 @@
 import telebot
-from telegram import Update
 from urllib.request import urlopen
 print('вроде работает')
 
