@@ -12,7 +12,7 @@ idpetrov = 749639460
 def check_function(message):    
     
     if 'папупэ' in message.text.lower():
-         bot.send_photo(message.chat.id, 'https://sun9-4.userapi.com/impg/h8E9bKCHA0jBy60GHtfbsKN3Vawc7qNBjs2jGw/aTjxJKqQ8Us.jpg?size=270x204&quality=95&sign=3da240910d5ce7297ebd638e669891e3&type=album', reply_to_message_id=message.message_id)
+         bot.send_photo(message.chat.id, 'https://sun9-78.userapi.com/impg/W3qld9KCDkHmgIdVuxv1wPTWwXwO2_bVDhgWGg/hiuj6cV59qs.jpg?size=194x165&quality=95&sign=da93bfab675b2199b73583f77494c0be&type=album', reply_to_message_id=message.message_id)
 
     elif 'петров' in message.text.lower():
          bot.reply_to(message, f'[петров](tg://user?id={idpetrov}), тут такое пишут про тебя\! я бы на твоем месте зашел посмотреть', parse_mode='MarkdownV2')
