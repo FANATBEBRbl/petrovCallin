@@ -8,12 +8,12 @@ from datetime import datetime
 print('пошла жара')
 
 # основа = 6195688863:AAGmQ2WyMfXsvQw6lN0p_YDFCTYsZtvKQTE // тест = 6320290793:AAE1TCymMJBRwqZmQ3NZWGiXS_QpBe4p08k
-bot = telebot.TeleBot('6320290793:AAE1TCymMJBRwqZmQ3NZWGiXS_QpBe4p08k')
+bot = telebot.TeleBot('6195688863:AAGmQ2WyMfXsvQw6lN0p_YDFCTYsZtvKQTE')
 
 # айди петрова = 749639460 // айди лени = 733741843 // айди гешки = 581900751
-idpetrov = 733741843
+idpetrov = 749639460
 
-# айди чата разработчиков = -1001721760588 // айди парни 2 = -1001942924537
+# айди парни 2 = -1001942924537 //  айди чата разработчиков = -1001721760588
 chat_id = None
 
 ###
