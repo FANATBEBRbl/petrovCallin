@@ -41,7 +41,7 @@ def check_function(message):
          bot.send_animation(message.chat.id,'https://media.tenor.com/gp-mo_qqNzUAAAAC/ryan-gosling-barbie.gif', reply_to_message_id=message.message_id)
 
     elif 'заебал сука блять нахуй' in message.text.lower():
-        for x in range(2):
+        for x in range(10):
          bot.send_message(-1001721760588, f'[Михаил](tg://user?id={idpetrov})', parse_mode='MarkdownV2')
          x+1
          time.sleep(1)
